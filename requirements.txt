@@ -1,0 +1,4 @@
+rich>=13.7
+pydantic>=2.7
+pyyaml>=6.0.1
+ollama>=0.3.0
