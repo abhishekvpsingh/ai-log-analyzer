@@ -1,3 +1,4 @@
 .venv
 ai_powered_log_analyzer_full_project_blueprint_mac_no_paid_resources.md
 test.py
+src/log_analyzer/__pycache__/
